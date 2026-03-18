@@ -165,10 +165,12 @@ Instant payout sent to worker
 ## 🏗️ System Architecture
 
 
-Flutter Mobile App  
+React Native   
         ↓  
-Firebase Backend (Auth + Firestore)  
+Node.Js Backend 
         ↓  
+Database (Mongo DB / PostgreSQL)
+        ↓ 
 Python AI Services  
         ↓  
 External APIs (Weather, AQI, Disaster)  
@@ -182,12 +184,12 @@ Payment Gateway (UPI / Razorpay sandbox)
 
 ### 📱 Frontend
 
-* Flutter
+* React Native
 
 ### 🔧 Backend
 
-* Firebase Authentication
-* Firestore Database
+* Node.js
+* MongoDB/PostgreSQl Database
 * Cloud Functions
 
 ### 🤖 AI / ML
